@@ -1,0 +1,114 @@
+ERROR - 2026-02-09 16:11:04 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/Database/MySQLi/Connection.php(201): mysqli->real_connect('localhost', '', Object(SensitiveParameterValue), '', 3306, '', 0)
+#1 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/Database/BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/Database/BaseConnection.php(1565): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#4 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/Database/BaseConnection.php(1585): CodeIgniter\Database\BaseConnection->listTables()
+#5 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/Database/MigrationRunner.php(821): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#6 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/Database/MigrationRunner.php(173): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/Commands/Database/Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/CLI/SignalTrait.php(245): CodeIgniter\Commands\Database\Migrate::{closure:CodeIgniter\Commands\Database\Migrate::run():88}()
+#9 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/Commands/Database/Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked(Object(Closure))
+#10 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/CLI/Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#11 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#12 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/Boot.php(442): CodeIgniter\CLI\Console->run()
+#13 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/Boot.php(166): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#14 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#15 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' (using password: NO) in /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/Database/MySQLi/Connection.php:231
+Stack trace:
+#0 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/Database/BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/Database/BaseConnection.php(1565): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#3 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/Database/BaseConnection.php(1585): CodeIgniter\Database\BaseConnection->listTables()
+#4 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/Database/MigrationRunner.php(821): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#5 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/Database/MigrationRunner.php(173): CodeIgniter\Database\MigrationRunner->ensureTable()
+#6 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/Commands/Database/Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#7 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/CLI/SignalTrait.php(245): CodeIgniter\Commands\Database\Migrate::{closure:CodeIgniter\Commands\Database\Migrate::run():88}()
+#8 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/Commands/Database/Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked(Object(Closure))
+#9 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/CLI/Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#10 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#11 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/Boot.php(442): CodeIgniter\CLI\Console->run()
+#12 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/Boot.php(166): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#13 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#14 {main}
+ERROR - 2026-02-09 16:11:49 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/Database/MySQLi/Connection.php:201
+Stack trace:
+#0 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/Database/MySQLi/Connection.php(201): mysqli->real_connect('localhost', '', Object(SensitiveParameterValue), '', 3306, '', 0)
+#1 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/Database/BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#3 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/Database/BaseConnection.php(1565): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#4 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/Database/BaseConnection.php(1585): CodeIgniter\Database\BaseConnection->listTables()
+#5 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/Database/MigrationRunner.php(821): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#6 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/Database/MigrationRunner.php(173): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/Commands/Database/Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/CLI/SignalTrait.php(245): CodeIgniter\Commands\Database\Migrate::{closure:CodeIgniter\Commands\Database\Migrate::run():88}()
+#9 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/Commands/Database/Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked(Object(Closure))
+#10 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/CLI/Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#11 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#12 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/Boot.php(442): CodeIgniter\CLI\Console->run()
+#13 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/Boot.php(166): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#14 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#15 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' (using password: NO) in /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/Database/MySQLi/Connection.php:231
+Stack trace:
+#0 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/Database/BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/Database/BaseConnection.php(654): CodeIgniter\Database\BaseConnection->initialize()
+#2 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/Database/BaseConnection.php(1565): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#3 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/Database/BaseConnection.php(1585): CodeIgniter\Database\BaseConnection->listTables()
+#4 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/Database/MigrationRunner.php(821): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#5 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/Database/MigrationRunner.php(173): CodeIgniter\Database\MigrationRunner->ensureTable()
+#6 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/Commands/Database/Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#7 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/CLI/SignalTrait.php(245): CodeIgniter\Commands\Database\Migrate::{closure:CodeIgniter\Commands\Database\Migrate::run():88}()
+#8 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/Commands/Database/Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked(Object(Closure))
+#9 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/CLI/Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#10 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/CLI/Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#11 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/Boot.php(442): CodeIgniter\CLI\Console->run()
+#12 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/system/Boot.php(166): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#13 /Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#14 {main}
+CRITICAL - 2026-02-09 16:29:36 --> CodeIgniter\Database\Exceptions\DataException: Allowed fields must be specified for model: "App\Models\ProductModel"
+[Method: POST, Route: api/products]
+in SYSTEMPATH/Model.php on line 675.
+ 1 SYSTEMPATH/Model.php(675): CodeIgniter\Database\Exceptions\DataException::forInvalidAllowedFields('App\\Models\\ProductModel')
+ 2 SYSTEMPATH/BaseModel.php(879): CodeIgniter\Model->doProtectFieldsForInsert([...])
+ 3 SYSTEMPATH/Model.php(665): CodeIgniter\BaseModel->insert([...], true)
+ 4 APPPATH/Controllers/ProductController.php(23): CodeIgniter\Model->insert([...])
+ 5 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\ProductController->create()
+ 6 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+ 7 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH/rewrite.php(44): require_once('/Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/public/index.php')
+CRITICAL - 2026-02-09 16:31:08 --> CodeIgniter\Database\Exceptions\DataException: Allowed fields must be specified for model: "App\Models\ProductModel"
+[Method: POST, Route: api/products]
+in SYSTEMPATH/Model.php on line 675.
+ 1 SYSTEMPATH/Model.php(675): CodeIgniter\Database\Exceptions\DataException::forInvalidAllowedFields('App\\Models\\ProductModel')
+ 2 SYSTEMPATH/BaseModel.php(879): CodeIgniter\Model->doProtectFieldsForInsert([...])
+ 3 SYSTEMPATH/Model.php(665): CodeIgniter\BaseModel->insert([...], true)
+ 4 APPPATH/Controllers/ProductController.php(23): CodeIgniter\Model->insert([...])
+ 5 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\ProductController->create()
+ 6 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+ 7 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH/rewrite.php(44): require_once('/Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/public/index.php')
+CRITICAL - 2026-02-09 16:31:35 --> CodeIgniter\Database\Exceptions\DataException: Allowed fields must be specified for model: "App\Models\ProductModel"
+[Method: POST, Route: api/products]
+in SYSTEMPATH/Model.php on line 675.
+ 1 SYSTEMPATH/Model.php(675): CodeIgniter\Database\Exceptions\DataException::forInvalidAllowedFields('App\\Models\\ProductModel')
+ 2 SYSTEMPATH/BaseModel.php(879): CodeIgniter\Model->doProtectFieldsForInsert([...])
+ 3 SYSTEMPATH/Model.php(665): CodeIgniter\BaseModel->insert([...], true)
+ 4 APPPATH/Controllers/ProductController.php(23): CodeIgniter\Model->insert([...])
+ 5 SYSTEMPATH/CodeIgniter.php(951): App\Controllers\ProductController->create()
+ 6 SYSTEMPATH/CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ProductController))
+ 7 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH/rewrite.php(44): require_once('/Users/ginarizkaa/Downloads/codeigniter4-framework-e7753bc/public/index.php')
